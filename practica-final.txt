@@ -1,0 +1,38 @@
+-------------------------------
+Problemarica:
+"La empresa mexicana SeperTech pierde mucha plata porque en las transacciones de moneda internacional hay errores de personal al realizar calculos a mano para pasar de euro a pesos mexicnos y de dolar a peso mexicano en los pagos de importaciones."
+
+-------------------------------
+Algoritmo:
+1. Definir el valor de EUR y USD con respecto a MXN 
+2. Solicitar al usuario el tipo de conversion (EUR a MXN o USD a MXN)
+3. Solicitar al usuario el monto a convertir
+4. Realozar la conversion utilizando el tipo de cambio correspondiente
+5. Mostrar resultado de conversion al usuario
+
+-------------------------------
+Pseudocodigo:
+Inicio
+    # Paso 1: Definir el valor de EUR y USD con respecto a MXN
+    Definir tipo_de_cambio_eur_a_mxn = 23.7
+    Definir tipo_de_cambio_usd_a_mxn = 20.7
+
+    # Paso 2: Solicitar al usuario el tipo de conversion (EUR a MXN o USD a MXN)
+    Mostrar mensaje: "Ingrese moneda de origen para la conversion EUR o USD: "
+
+    # Paso 3: Solicitar al usuario el monto a convertir
+    Mostrar mensaje: "Ingrese el monto a convertir: "
+
+    # Paso 4: Realozar la conversion utilizando el tipo de cambio correspondiente
+    # Paso 5: Mostrar resultado de conversion al usuario
+    # Hacemos Paso 4 y 5 juntos
+    Si tipo_conversion == "EUR"
+        calcular resultado = monto_a_convertir*tipo_de_cambio_eur_a_mxn
+        Mostrar: "El resultado de la conversion de EUR a MXN es: ", resultado, "pesos mexicanos"
+    Sino tipo_conversion == "USD"
+        calcular resultado = monto_a_convertir*tipo_de_cambio_usd_a_mxn
+        Mostrar: "El resultado de la conversion de USD a MXN es: ", resultado, "pesos mexicanos"
+    Sino
+        Mostrar: "Tipo de conversion invalida o no disponible, por favor colocar EUR o USD"
+Fin
+

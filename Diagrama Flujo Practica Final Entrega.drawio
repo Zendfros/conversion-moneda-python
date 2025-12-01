@@ -1,0 +1,102 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" version="29.2.1">
+  <diagram id="C5RBs43oDa-KdzZeNtuy" name="Page-1">
+    <mxGraphModel dx="925" dy="540" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="WIyWlLk6GJQsqaUBKTNV-0" />
+        <mxCell id="WIyWlLk6GJQsqaUBKTNV-1" parent="WIyWlLk6GJQsqaUBKTNV-0" />
+        <mxCell id="AZ1BymvVGtgshYbhFWV1-2" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="AZ1BymvVGtgshYbhFWV1-0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="AZ1BymvVGtgshYbhFWV1-1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AZ1BymvVGtgshYbhFWV1-0" parent="WIyWlLk6GJQsqaUBKTNV-1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="Inicio" vertex="1">
+          <mxGeometry height="80" width="80" x="270" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="AZ1BymvVGtgshYbhFWV1-4" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="AZ1BymvVGtgshYbhFWV1-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="AZ1BymvVGtgshYbhFWV1-3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AZ1BymvVGtgshYbhFWV1-1" parent="WIyWlLk6GJQsqaUBKTNV-1" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Definir tipo_de_cambio_eur_a_mxn = 23.7" vertex="1">
+          <mxGeometry height="60" width="190" x="215" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="AZ1BymvVGtgshYbhFWV1-6" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="AZ1BymvVGtgshYbhFWV1-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="AZ1BymvVGtgshYbhFWV1-5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AZ1BymvVGtgshYbhFWV1-3" parent="WIyWlLk6GJQsqaUBKTNV-1" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Definir tipo_de_cambio_usd_a_mxn = 20.7" vertex="1">
+          <mxGeometry height="60" width="185" x="217.5" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="AZ1BymvVGtgshYbhFWV1-8" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="AZ1BymvVGtgshYbhFWV1-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="AZ1BymvVGtgshYbhFWV1-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AZ1BymvVGtgshYbhFWV1-5" parent="WIyWlLk6GJQsqaUBKTNV-1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Mostrar mensaje: &quot;Ingrese moneda de origen para la conversion EUR o USD: &quot;" vertex="1">
+          <mxGeometry height="60" width="210" x="205" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="AZ1BymvVGtgshYbhFWV1-10" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="AZ1BymvVGtgshYbhFWV1-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="AZ1BymvVGtgshYbhFWV1-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AZ1BymvVGtgshYbhFWV1-7" parent="WIyWlLk6GJQsqaUBKTNV-1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Mostrar mensaje: &quot;Ingrese el monto a convertir: &quot;" vertex="1">
+          <mxGeometry height="60" width="220" x="200" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="AZ1BymvVGtgshYbhFWV1-12" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="AZ1BymvVGtgshYbhFWV1-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="AZ1BymvVGtgshYbhFWV1-11" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AZ1BymvVGtgshYbhFWV1-19" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="AZ1BymvVGtgshYbhFWV1-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="AZ1BymvVGtgshYbhFWV1-18" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AZ1BymvVGtgshYbhFWV1-9" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="tipo_conversion == &quot;EUR&quot;" vertex="1">
+          <mxGeometry height="120" width="140" x="240" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="AZ1BymvVGtgshYbhFWV1-14" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="AZ1BymvVGtgshYbhFWV1-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="AZ1BymvVGtgshYbhFWV1-13" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AZ1BymvVGtgshYbhFWV1-11" parent="WIyWlLk6GJQsqaUBKTNV-1" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="calcular resultado = monto_a_convertir*tipo_de_cambio_eur_a_mxn" vertex="1">
+          <mxGeometry height="60" width="270" x="470" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="AZ1BymvVGtgshYbhFWV1-30" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="AZ1BymvVGtgshYbhFWV1-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="AZ1BymvVGtgshYbhFWV1-26">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1120" y="620" />
+              <mxPoint x="1120" y="1040" />
+              <mxPoint x="310" y="1040" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AZ1BymvVGtgshYbhFWV1-13" parent="WIyWlLk6GJQsqaUBKTNV-1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Mostrar: &quot;El resultado de la conversion de EUR a MXN es: &quot;, resultado, &quot;pesos mexicanos&quot;" vertex="1">
+          <mxGeometry height="60" width="205" x="810" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="AZ1BymvVGtgshYbhFWV1-21" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="AZ1BymvVGtgshYbhFWV1-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="AZ1BymvVGtgshYbhFWV1-20" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AZ1BymvVGtgshYbhFWV1-25" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="AZ1BymvVGtgshYbhFWV1-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="AZ1BymvVGtgshYbhFWV1-24" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AZ1BymvVGtgshYbhFWV1-18" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="tipo_conversion == &quot;USD&quot;" vertex="1">
+          <mxGeometry height="120" width="140" x="240" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="AZ1BymvVGtgshYbhFWV1-23" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="AZ1BymvVGtgshYbhFWV1-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="AZ1BymvVGtgshYbhFWV1-22" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AZ1BymvVGtgshYbhFWV1-20" parent="WIyWlLk6GJQsqaUBKTNV-1" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="calcular resultado = monto_a_convertir*tipo_de_cambio_usd_a_mxn" vertex="1">
+          <mxGeometry height="60" width="270" x="470" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="AZ1BymvVGtgshYbhFWV1-28" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="AZ1BymvVGtgshYbhFWV1-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="AZ1BymvVGtgshYbhFWV1-26">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="927" y="1020" />
+              <mxPoint x="310" y="1020" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AZ1BymvVGtgshYbhFWV1-22" parent="WIyWlLk6GJQsqaUBKTNV-1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Mostrar: &quot;El resultado de la conversion de USD a MXN es: &quot;, resultado, &quot;pesos mexicanos&quot;" vertex="1">
+          <mxGeometry height="70" width="200" x="827" y="785" as="geometry" />
+        </mxCell>
+        <mxCell id="AZ1BymvVGtgshYbhFWV1-27" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="AZ1BymvVGtgshYbhFWV1-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="AZ1BymvVGtgshYbhFWV1-26" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AZ1BymvVGtgshYbhFWV1-24" parent="WIyWlLk6GJQsqaUBKTNV-1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Mostrar: &quot;Tipo de conversion invalida o no disponible, por favor colocar EUR o USD&quot;" vertex="1">
+          <mxGeometry height="60" width="255" x="182.5" y="940" as="geometry" />
+        </mxCell>
+        <mxCell id="AZ1BymvVGtgshYbhFWV1-26" parent="WIyWlLk6GJQsqaUBKTNV-1" style="ellipse;whiteSpace=wrap;html=1;" value="Fin" vertex="1">
+          <mxGeometry height="80" width="80" x="270" y="1070" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
